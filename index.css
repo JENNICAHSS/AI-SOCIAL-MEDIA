@@ -1,0 +1,28 @@
+/* Tailwind CSS v4 — imported via @tailwindcss/vite plugin */
+@import "tailwindcss";
+
+/* Minimal base overrides */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Monospace for Veo prompt boxes and captions */
+.font-mono-editorial {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* Copy feedback animation */
+@keyframes fade-out {
+  0%   { opacity: 1; }
+  70%  { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.animate-fade-out {
+  animation: fade-out 1.4s forwards;
+}
